@@ -1,0 +1,17 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+plan-review.txt
+
+# Keys and secrets
+*.pem
+
+# Java / Maven
+target/
+
+# IDE
+.idea/
+*.iml
